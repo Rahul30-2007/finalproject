@@ -1,0 +1,1 @@
+# counselor model stub
